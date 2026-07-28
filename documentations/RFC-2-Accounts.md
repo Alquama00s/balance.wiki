@@ -326,7 +326,4 @@ Practical implementation guidance:
 - Audit: use `AUDIT_LOGS` or DB triggers to capture critical changes; ensure audits are written reliably.
 - Scheduling: recurring transactions should be processed by a worker that selects by `next_execution_at` and `active` and uses idempotency keys to avoid duplicates.
 
-If you want, I can now:
-- commit a small Liquibase changelog template for any required schema changes,
-- make `GOALS.sub_account_id` explicitly nullable in the ERD and provide a migration plan,
-- or run a code search to list places in the repository that reference `account_id`/`sub_account_id` to prepare implementation tasks.
+
